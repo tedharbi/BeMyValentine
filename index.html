@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="yes.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <script src="https://open.spotify.com/embed/iframe-api/v1" async></script>
+    <title>Valentine's Proposal</title>
+</head>
+
+<body>
+    <div class="container">
+        <img class="image image-left" src="giphy.gif"></img>
+        <div class="Mainprompt">
+            <h1 class="hh" id="name">hi pretty peachy!</h1>
+            <p class="pp" id="question">Will you be my Valentine?</p>
+            <div class="buttons">
+                <button id="no-button" onclick="showMessage('No')">No</button>
+                <button onclick="showMessage('Yes')" id="yesButton">Yes</button>
+            </div>
+            <div class="hidden-message" id="no-message">
+                <p>Nice try, but you can't escape that easily!</p>
+            </div>
+            <div class="message" id="additional-message" style="display: none;"></div>
+            <div class="message" id="additional-message2" style="display: none;"></div>
+        </div>
+        <img class="image image-right" src="giphy.gif"></img>
+    </div>
+    <script src="yep.js"></script>
+</body>
+
+</html>
