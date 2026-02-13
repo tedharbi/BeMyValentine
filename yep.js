@@ -27,8 +27,8 @@ function showMessage(response) {
         noButton.style.position = "absolute";
 
         // Change image source to "gun.gif"
-        document.querySelector(".image-left").src = "gun.gif";
-        document.querySelector(".image-right").src = "gun.gif";
+        document.querySelector(".image-left").src = "punchycat.gif";
+        document.querySelector(".image-right").src = "punchycat.gif";
 
         // Generate random coordinates within the visible container
         const randomX = Math.max(0, Math.floor(Math.random() * maxWidth));
